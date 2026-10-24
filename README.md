@@ -13,16 +13,6 @@
 
 ---
 
-### 梯子/ 翻墙 / 科学上网
-
-网站：[https://pwy.cy-2026.us/#/register?code=9cGAWo9e](https://pwy.cy-2026.us/#/register?code=9cGAWo9e)
-
-99一年，12一个月，168g，千兆带宽，全平台支持。
-
-客户端下载：[Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases)
-
----
-
 ## 快捷入口
 
 | 入口 | 用途 | 地址 |
