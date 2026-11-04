@@ -19,6 +19,7 @@
 | :--- | :--- | :--- |
 | 购买站 | 选商品、付款、拿兑换码和订单说明 | [catfk.com/shop/1RMPJ31P](https://catfk.com/shop/1RMPJ31P) |
 | 兑换站 | 按订单说明兑换对应套餐 | [crarook.svipai.cc](https://crarook.svipai.cc) |
+| 机场 | 全平台支持、千兆机场 | [https://cy.cyoo.top/](https://cy.cyoo.top/) |
 
 CDK 就是兑换码。付款后请把订单号和兑换码存好，售后直接走订单里的客服入口找我们。
 
